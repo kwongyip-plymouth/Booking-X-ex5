@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="page_padding">16dp</dimen>
+    <dimen name="card_radius">12dp</dimen>
+    <dimen name="logo_size">96dp</dimen>
+    <dimen name="login_card_width">440dp</dimen>
+    <dimen name="form_max_width">960dp</dimen>
+    <dimen name="card_stroke">1dp</dimen>
+    <dimen name="selected_stroke">2dp</dimen>
+    <!-- 340 + 240 = 580dp, so a phone portrait stays slideable and sw600dp shows both. -->
+    <dimen name="pane_list_width">340dp</dimen>
+    <dimen name="pane_detail_width">240dp</dimen>
+</resources>

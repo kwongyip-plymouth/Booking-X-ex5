@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Booking-X</string>
+    <string name="login">Log In</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login_subtitle">Shared rooms for Company X</string>
+    <string name="login_note">Sign in as the manager. The password is not checked or stored.</string>
+    <string name="remember_username">Remember Username</string>
+    <string name="error_username_required">Enter a username</string>
+    <string name="error_unknown_username">Unknown username</string>
+    <string name="logo_description">Booking-X</string>
+</resources>
