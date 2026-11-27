@@ -10,6 +10,7 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.BookingX">
+        android:name=".BookingApp"
 
         <activity
             android:name=".ui.LoginActivity"
@@ -24,6 +25,19 @@
         <activity
             android:name=".ui.SpaceOverviewActivity"
             android:exported="false" />
+
+        <activity
+            android:name=".ui.BookingDetailActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.RequestsActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.CreateBookingActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
 
     </application>
 
