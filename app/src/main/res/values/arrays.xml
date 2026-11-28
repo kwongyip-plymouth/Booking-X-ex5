@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="host_suggestions">
+        <item>Chris</item>
+        <item>A. Wong</item>
+        <item>Zoe</item>
+        <item>Michael</item>
+        <item>Charles</item>
+        <item>Sam</item>
+    </string-array>
+</resources>
